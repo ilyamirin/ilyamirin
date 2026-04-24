@@ -1,36 +1,52 @@
-# I build AI-native systems.
+# I build AI-native systems across coding, agents, and multimodal media generation.
 
-I’m a Staff-level engineer focused on coding agents, LLM backends, and production GenAI systems. My work spans AI-native engineering workflows, OpenAI-compatible infrastructure, local control planes for autonomous runtimes, and product-grade AI systems that have to be understandable, operable, and worth using in the real world.
+I'm a Staff-level engineer focused on coding agents, benchmark and evaluation workflows, LLM backends, runtime control planes, and multimodal product systems.
+
+My work sits at the boundary between AI infrastructure and real products: agent execution, OpenAI-compatible model access, orchestration, verification, and generated-media systems that have to become usable interfaces, not just demos.
 
 I care about turning intent into working software fast, then hardening it into something reliable, maintainable, and production-ready.
 
-## Selected Projects
+## AI Systems and Engineering Workflows
+
+### [agent-bench-lab](https://github.com/ilyamirin/agent-bench-lab)
+Reproducible benchmark harness for comparing coding agents on the same real codebase, task pack, and verification flow.
 
 ### [aquarium_nullclaw](https://github.com/ilyamirin/aquarium_nullclaw)
-Local control plane for deploying, operating, and observing isolated NullClaw runtimes through LiteLLM, Infisical, monitoring, and a Django-based operator UI.
-
-### [paralithodes](https://github.com/ilyamirin/paralithodes)
-Secure Dockerized OpenClaw deployment with controlled egress, internal proxies, and enterprise-ready AI skills for chat, mail, transcription, and RAG.
+Local control plane for deploying, isolating, and operating agent runtimes through LiteLLM, Infisical, monitoring, and a Django-based operator UI.
 
 ### [replicate_proxy](https://github.com/ilyamirin/replicate_proxy)
-OpenAI-compatible proxy layer for model access and orchestration, built to make AI integrations cleaner, more observable, and easier to operate.
+OpenAI-compatible proxy and orchestration layer for routing model access across external AI providers with streaming, tools, and assistant state.
+
+### [autocoder](https://github.com/ilyamirin/autocoder)
+Autonomous coding delivery demo stack that turns tasks into reviewed, CI-validated, live application changes.
+
+### [LoomPilot](https://github.com/ilyamirin/LoomPilot)
+Operator-facing autonomous coding workspace that moves ideas through task intake, execution, verification, and deployment with minimal human overhead.
+
+## Multimodal Product Systems
 
 ### [latent_space](https://github.com/ilyamirin/latent_space)
-AI-native product experiment where generative works become interactive tarot-like objects with search, reveal, and meaning-driven navigation.
+Interactive AI-native gallery where generative works become searchable, reveal-driven, tarot-like media objects.
+
+### [Mars90210](https://github.com/ilyamirin/Mars90210)
+Narrative sci-fi media system that combines generated visual assets, canon, text, and site structure into a coherent story product.
+
+### [speaking_arcane](https://github.com/ilyamirin/speaking_arcane)
+Mobile-first narrative interface where generated tarot voices, visual framing, and interaction design form a multimodal reading experience.
 
 ### [arrakis](https://github.com/ilyamirin/arrakis)
-Minimalist browser tactics game inspired by Dune: harvest spice, move like a knight, avoid sandworms, and ride an ornithopter across Arrakis.
+Interactive browser tactics product that demonstrates generated visual systems, world-building, and compact game-loop design.
 
 ### [Reef-Hunger](https://github.com/ilyamirin/Reef-Hunger)
-Fast mobile-first arcade game where a hungry anemone devours sea creatures on a falling tactical grid while dodging cursed ocean junk.
+Fast browser arcade product that turns generative visual direction and interaction design into a finished mobile-first play experience.
 
 ## What I work on
 
-- Coding agents and AI-native development workflows
-- LLM backends and OpenAI-compatible services
-- Production GenAI systems and internal AI platforms
-- Retrieval, orchestration, and model access layers
-- Browser products, interactive systems, and experimental AI experiences
+- Coding-agent systems and AI-native engineering workflows
+- Benchmark and evaluation systems for model-assisted development
+- LLM backends and OpenAI-compatible infrastructure
+- Runtime control planes, orchestration, and model access layers
+- Multimodal content-generation pipelines and interactive AI products
 
 ## Links
 
